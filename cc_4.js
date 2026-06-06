@@ -67,3 +67,14 @@ else if (customerType === "senior"){
 else {
     extraDisocount = 0;
 }
+
+for (let customer = 1; customer <=3; customer ++) {
+    let totalCost = 0;
+    for (let product of products) {
+        totalCost += product.discountedPrice;
+        product.inventory--;
+    }
+    totalCost = totalCost - (totalCost * extraDiscount);
+    console.log("Customer #" + customer);
+    console.log("Total Cost: $" + totalCost.toFixed(2));
+}
