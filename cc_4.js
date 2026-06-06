@@ -83,3 +83,9 @@ let singleProduct = products[0];
 for (let key in singleProduct) {
     console.log(key + ":" + singleProduct[key]);
 }
+
+for (let product of products) {
+    for (let [key, value] of Object.entries(product)) {
+        console.log(key + ": " + value);
+    }
+}
