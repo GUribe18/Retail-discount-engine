@@ -30,3 +30,28 @@ let products = [
     inventory: 25
 }
 ];
+
+for (let product of products) {
+    let discount = 0;
+    switch (product.category) {
+        case "electronics":
+            discount = product.price * 0.20;
+            break;
+
+        case "apperal":
+            discount = product.price * 0.15;
+            break;
+
+        case "groceries":
+            discount = product.price * 0.10;
+            break;
+
+        case "household":
+            discount = product.price * 0.10;
+            break;
+
+        default:
+            discount = 0;
+    }
+    product.discountedPrice = product.price - discount;
+}
