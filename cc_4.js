@@ -78,3 +78,8 @@ for (let customer = 1; customer <=3; customer ++) {
     console.log("Customer #" + customer);
     console.log("Total Cost: $" + totalCost.toFixed(2));
 }
+
+let singleProduct = products[0];
+for (let key in singleProduct) {
+    console.log(key + ":" + singleProduct[key]);
+}
